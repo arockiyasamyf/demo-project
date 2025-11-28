@@ -1,3 +1,2 @@
-i am Hendricks
-
-j=30
+i am Hendrikcs
+a=80
